@@ -1,0 +1,183 @@
+header {
+    display: grid;
+    place-items: center;
+    background-color: aliceblue;
+}
+.topoftop {
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    grid-auto-flow: column;
+    gap: 100px;
+}
+
+select {
+    padding:10px;
+    border-radius:10px;
+    width:300px;
+}
+
+option {
+    padding:20px;
+}
+
+.country {
+    padding:10px 20px;
+    background-color: black;
+    color: white;
+    border-radius:10px;
+}
+
+ul {
+    list-style: none;
+    display: grid;
+    grid-auto-flow: column;
+    place-content: center;
+    justify-items: center;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.info {
+    background-color: black;
+    color: white;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    align-items: center;
+    font-family: sans-serif;
+    overflow: hidden;
+    
+}
+
+.name {
+    text-align: center;
+}
+
+h1 {
+    font-size: 60px;
+    margin: 0;
+    padding: 0;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.about {
+    font-weight:900;
+    font-size: 35px;
+    margin: 0;
+    padding: 0;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.date {
+    letter-spacing:1px;
+    color: grey;
+    font-size:18px;
+}
+
+.buy {
+    background-color: blue;
+    color: white;
+    padding:15px;
+    font-size:19px;
+    border-radius:40px;
+    width:160px;
+    border-style: none;
+}
+
+.buy:hover {
+    background-color: rgb(0, 0, 139);
+    cursor: pointer;
+}
+
+.learn {
+    opacity:1;
+    color: white;
+    background-color: transparent;
+    padding:15px;
+    color: blue;
+    border-radius:40px;
+    border-style: none;
+    border:1px solid blue;
+    width:80px;
+    font-size:19px;
+
+}
+
+.learn:hover {
+    background-color: blue;
+    color: black;
+    cursor: pointer;
+}
+
+.buttons {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 20px;
+    place-content: center;
+    justify-items: center;
+}
+.iPhone17 {
+    display: grid;
+    place-items: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    overflow: hidden;
+}
+
+.photo17 {
+    overflow: hidden;
+    margin-bottom:-200px;
+}
+
+.Air {
+    font-family: sans-serif;
+    margin-top:50px;
+    background-color: aliceblue;
+    overflow: hidden;
+}
+
+.Airphone {
+    overflow: hidden;
+    display: grid;
+    place-items: end;
+    margin-top:-160px;
+    margin-bottom: 50px;
+    overflow: hidden;
+    margin-left: 280px;
+}
+
+h1 {
+    font-family: sans-serif;
+}
+
+p {
+    font-family: sans-serif;
+}
+
+.chromatic {
+    display: grid;
+    align-items: center;
+    place-content: center;
+    text-align: center;
+    overflow: hidden;
+    background-color: aliceblue;
+}
+
+.last {
+    color: white;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    align-items: center;
+    font-family: sans-serif;
+    overflow: hidden;
+}
+
+.chrchromaticphoto {
+    overflow: hidden;
+    margin-top: 50px;
+}
